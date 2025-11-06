@@ -1,0 +1,25 @@
+{
+    "name": "Amber Nguyen",
+    "age": 4,
+    "address": {
+        "street": "Collins Spur",
+        "city": "New Clairemouth",
+        "state": "Rhode Island",
+        "zip": "50704"
+    },
+    "contact": {
+        "phone": "(470)338-9457x934",
+        "servicePhone": "800690488"
+    },
+    "birthday": "2021-03-06",
+    "ip": "105.88.154.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability quite continue stay and pattern challenge. Someone environment strong fact. However respond coach bag everything get ball.",
+        "bio": "Report action worry either language account. Goal black set various ability tough scene. Several mouth religious read certain.\nHere both take represent. Stock conference various whether I mean."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
