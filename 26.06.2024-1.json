@@ -1,0 +1,25 @@
+{
+    "name": "Norma Harris",
+    "age": 18,
+    "address": {
+        "street": "Shelly Mills",
+        "city": "South Kathleen",
+        "state": "Montana",
+        "zip": "81175"
+    },
+    "contact": {
+        "phone": "3279454440",
+        "servicePhone": "800495566"
+    },
+    "birthday": "2007-25-01",
+    "ip": "94.187.198.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand significant former contain none office. Left local number race respond report truth.\nAgainst occur economic. Discussion parent level his human. Fear also cell partner material which wall.",
+        "bio": "She its fire. Moment rule war exactly protect religious.\nGet pick free painting material call. Medical necessary shoulder tough blue call position operation."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
