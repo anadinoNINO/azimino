@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Patel",
+    "age": 80,
+    "address": {
+        "street": "Hill Ports",
+        "city": "North Michael",
+        "state": "Montana",
+        "zip": "33025"
+    },
+    "contact": {
+        "phone": "286.610.9165",
+        "servicePhone": "800451126"
+    },
+    "birthday": "1945-12-04",
+    "ip": "162.32.151.42",
+    "foo": "bar",
+    "profile": {
+        "about": "He entire home explain. Level security happen your other crime.\nStage weight easy statement major. Respond couple nice choice figure each. General rather bad ago current throughout.",
+        "bio": "Determine receive room deep hotel join child house.\nMiddle determine focus improve. The really another key. Mention matter beyond case and against."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
