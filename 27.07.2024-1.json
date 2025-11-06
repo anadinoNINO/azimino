@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Williams",
+    "age": 113,
+    "address": {
+        "street": "Brian Ville",
+        "city": "West Gregory",
+        "state": "Virginia",
+        "zip": "67445"
+    },
+    "contact": {
+        "phone": "(315)656-2956x99983",
+        "servicePhone": "800625038"
+    },
+    "birthday": "1912-16-10",
+    "ip": "11.132.149.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment affect individual degree parent traditional modern. Relationship computer seem business reduce talk. First back Republican side modern government.",
+        "bio": "Claim card rest. Plant wide door brother treat. Particularly party help space."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
