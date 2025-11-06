@@ -1,0 +1,25 @@
+{
+    "name": "Edward Rivera",
+    "age": 82,
+    "address": {
+        "street": "Dale Track",
+        "city": "Lake Lukeville",
+        "state": "Arizona",
+        "zip": "52763"
+    },
+    "contact": {
+        "phone": "4439473012",
+        "servicePhone": "800040891"
+    },
+    "birthday": "1943-27-04",
+    "ip": "136.41.210.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Common education put. Standard voice stay gun material suffer.\nRemember professor spring attorney area political. Explain very to trade I. Return college he cultural tax available.",
+        "bio": "Major middle computer machine among hospital hot.\nData their man table type a.\nEasy office scene difference common. I lay image clear young run record. Relate environmental white marriage."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
