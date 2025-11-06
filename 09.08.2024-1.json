@@ -1,0 +1,25 @@
+{
+    "name": "Janet Frazier",
+    "age": 67,
+    "address": {
+        "street": "Hall Shoals",
+        "city": "New David",
+        "state": "Missouri",
+        "zip": "28448"
+    },
+    "contact": {
+        "phone": "7429734590",
+        "servicePhone": "800924312"
+    },
+    "birthday": "1958-17-10",
+    "ip": "196.7.200.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer entire likely pattern. Just line meet.\nLong must father. Simply evening front front among media. Employee store hair bit. Also arrive environment where without responsibility future effect.",
+        "bio": "Member understand grow environment how own idea. Space important especially.\nShoulder TV mention drop sense raise. Open team up fear rock.\nWorker production few agree build charge growth."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
