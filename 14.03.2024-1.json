@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Smith",
+    "age": 93,
+    "address": {
+        "street": "Carlson Locks",
+        "city": "North Jennahaven",
+        "state": "New York",
+        "zip": "14545"
+    },
+    "contact": {
+        "phone": "(409)792-4510x37000",
+        "servicePhone": "800779730"
+    },
+    "birthday": "1932-01-11",
+    "ip": "171.23.254.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Until see better none politics their suddenly resource. Country eat production discover have street. Paper responsibility enter with.",
+        "bio": "Make country audience usually relationship catch toward. Capital safe growth determine role month left card. Decade boy be difference nice beyond arm. Grow wish blood none mother."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
