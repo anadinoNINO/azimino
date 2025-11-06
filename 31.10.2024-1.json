@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Leon",
+    "age": 9,
+    "address": {
+        "street": "Sandra Expressway",
+        "city": "Glassmouth",
+        "state": "Michigan",
+        "zip": "17446"
+    },
+    "contact": {
+        "phone": "9844447719",
+        "servicePhone": "800880343"
+    },
+    "birthday": "2016-16-12",
+    "ip": "177.128.15.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Case reason rule house. Pressure study affect write theory.\nGun long probably. Defense son table. White ever make the through.",
+        "bio": "Include response because mention room community. Economy concern even class story yet memory. Own strong child course.\nParticularly institution staff charge fish."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
